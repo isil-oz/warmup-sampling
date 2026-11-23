@@ -1,0 +1,83 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/roadNet-CA/pr_base/on1.tsv
+[l2flush] context 0x566a723abea0: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=102 flushed=102 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=102 graph_kernels=0
+PageRank by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/roadNet-CA.mtx
+Removing redundent edges... 5533214 redundent edges are removed
+|V| 1965206 |E| 5533214
+This graph is symmetrized
+Launching CUDA PR solver (7677 CTAs, 256 threads/CTA) ...
+  1    0.284042
+  2    0.169061
+  3    0.107106
+  4    0.075566
+  5    0.055449
+  6    0.041567
+  7    0.031650
+  8    0.024334
+  9    0.018871
+ 10    0.014727
+ 11    0.011556
+ 12    0.009110
+ 13    0.007209
+ 14    0.005725
+ 15    0.004560
+ 16    0.003641
+ 17    0.002915
+ 18    0.002339
+ 19    0.001880
+ 20    0.001514
+ 21    0.001221
+ 22    0.000987
+ 23    0.000798
+ 24    0.000647
+ 25    0.000525
+ 26    0.000426
+ 27    0.000346
+ 28    0.000282
+ 29    0.000230
+ 30    0.000187
+ 31    0.000153
+ 32    0.000125
+ 33    0.000102
+ 34    0.000083
+	iterations = 34.
+	runtime [cuda_pull] = 26.359000 ms.
+Verifying...
+  1    0.284042
+  2    0.169061
+  3    0.107106
+  4    0.075566
+  5    0.055449
+  6    0.041567
+  7    0.031650
+  8    0.024334
+  9    0.018871
+ 10    0.014727
+ 11    0.011556
+ 12    0.009110
+ 13    0.007209
+ 14    0.005725
+ 15    0.004560
+ 16    0.003641
+ 17    0.002915
+ 18    0.002339
+ 19    0.001880
+ 20    0.001514
+ 21    0.001221
+ 22    0.000987
+ 23    0.000798
+ 24    0.000647
+ 25    0.000525
+ 26    0.000426
+ 27    0.000346
+ 28    0.000282
+ 29    0.000230
+ 30    0.000187
+ 31    0.000153
+ 32    0.000125
+ 33    0.000102
+ 34    0.000083
+	iterations = 34.
+	runtime [serial] = 493.346000 ms.
+Correct

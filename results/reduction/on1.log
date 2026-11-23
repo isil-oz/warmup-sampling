@@ -1,0 +1,21 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/reduction/on1.tsv
+[l2flush] context 0x56bb7bc6ff00: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=201 flushed=201 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=201 graph_kernels=0
+./reduction Starting...
+
+GPU Device 0: "Ampere" with compute capability 8.6
+
+Using Device 0: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+
+Reducing array of type int
+
+16777216 elements
+256 threads (max)
+64 blocks
+
+Reduction, Throughput = 34.6034 GB/s, Time = 0.00194 s, Size = 16777216 Elements, NumDevsUsed = 1, Workgroup = 256
+
+GPU result = 2139353471
+CPU result = 2139353471
+
+Test passed

@@ -1,0 +1,50 @@
+[l2flush] injected: mode=off factor=2.00 out=/home/isil/l2flush-inject/results/histogram/off3.tsv
+[l2flush] mode=off launches=68 flushed=0 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=68 graph_kernels=0
+[[histogram]] - Starting...
+GPU Device 0: "Ampere" with compute capability 8.6
+
+CUDA device [NVIDIA GeForce RTX 3050 Ti Laptop GPU] has 20 Multi-Processors, Compute 8.6
+Initializing data...
+...allocating CPU memory.
+...generating input data
+...allocating GPU memory and copying input data
+
+Starting up 64-bin histogram...
+
+Running 64-bin GPU histogram for 67108864 bytes (16 runs)...
+
+histogram64() time (average) : 0.00039 sec, 170706.1734 MB/sec
+
+histogram64, Throughput = 170706.1734 MB/s, Time = 0.00039 s, Size = 67108864 Bytes, NumDevsUsed = 1, Workgroup = 64
+
+Validating GPU results...
+ ...reading back GPU results
+ ...histogram64CPU()
+ ...comparing the results...
+ ...64-bin histograms match
+
+Shutting down 64-bin histogram...
+
+
+Initializing 256-bin histogram...
+Running 256-bin GPU histogram for 67108864 bytes (16 runs)...
+
+histogram256() time (average) : 0.00039 sec, 171496.8531 MB/sec
+
+histogram256, Throughput = 171496.8531 MB/s, Time = 0.00039 s, Size = 67108864 Bytes, NumDevsUsed = 1, Workgroup = 192
+
+Validating GPU results...
+ ...reading back GPU results
+ ...histogram256CPU()
+ ...comparing the results
+ ...256-bin histograms match
+
+Shutting down 256-bin histogram...
+
+
+Shutting down...
+
+NOTE: The CUDA Samples are not meant for performance measurements. Results may vary when GPU Boost is enabled.
+
+[histogram] - Test Summary
+Test passed

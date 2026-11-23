@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+gardenia-upstream/
+accel-sim/
+graphs/
+traces/
+samples/

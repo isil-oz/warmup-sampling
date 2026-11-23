@@ -1,0 +1,85 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/email-Enron/pr_warp/on2.tsv
+[l2flush] context 0x651a8c9d7900: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=105 flushed=105 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=105 graph_kernels=0
+PageRank by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/email-Enron.mtx
+Removing redundent edges... 367662 redundent edges are removed
+|V| 36692 |E| 367662
+This graph is symmetrized
+Launching CUDA PR solver (144 CTAs, 256 threads/CTA) ...
+  1    0.975484
+  2    0.506886
+  3    0.255040
+  4    0.158986
+  5    0.099418
+  6    0.069582
+  7    0.049008
+  8    0.036594
+  9    0.027372
+ 10    0.021116
+ 11    0.016282
+ 12    0.012776
+ 13    0.010015
+ 14    0.007935
+ 15    0.006283
+ 16    0.005009
+ 17    0.003993
+ 18    0.003197
+ 19    0.002561
+ 20    0.002058
+ 21    0.001656
+ 22    0.001335
+ 23    0.001077
+ 24    0.000871
+ 25    0.000705
+ 26    0.000571
+ 27    0.000464
+ 28    0.000377
+ 29    0.000307
+ 30    0.000249
+ 31    0.000204
+ 32    0.000166
+ 33    0.000136
+ 34    0.000111
+ 35    0.000091
+	iterations = 35.
+	runtime [cuda_pull_warp] = 7.549000 ms.
+Verifying...
+  1    0.975484
+  2    0.506887
+  3    0.255040
+  4    0.158987
+  5    0.099419
+  6    0.069583
+  7    0.049009
+  8    0.036594
+  9    0.027372
+ 10    0.021116
+ 11    0.016282
+ 12    0.012776
+ 13    0.010015
+ 14    0.007935
+ 15    0.006282
+ 16    0.005009
+ 17    0.003993
+ 18    0.003197
+ 19    0.002562
+ 20    0.002059
+ 21    0.001656
+ 22    0.001335
+ 23    0.001077
+ 24    0.000871
+ 25    0.000705
+ 26    0.000571
+ 27    0.000464
+ 28    0.000377
+ 29    0.000306
+ 30    0.000249
+ 31    0.000203
+ 32    0.000166
+ 33    0.000135
+ 34    0.000111
+ 35    0.000091
+	iterations = 35.
+	runtime [serial] = 24.115000 ms.
+Correct

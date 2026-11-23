@@ -1,0 +1,11 @@
+roadNet-CA bfs_linear_lb trace_rc=0 241s Correct size=221M analysis_rc=0 256s kernels=556 mem_instr=2197045 tma_skipped=0 generic_non_global=0
+roadNet-CA sssp_linear_base trace_rc=0 176s Correct size=224M analysis_rc=0 322s kernels=556 mem_instr=3577970 tma_skipped=0 generic_non_global=0
+roadNet-CA sssp_linear_lb trace_rc=0 242s Correct size=230M analysis_rc=0 326s kernels=556 mem_instr=2683407 tma_skipped=0 generic_non_global=0
+web-Stanford bfs_linear_lb trace_rc=0 93s Correct size=82M analysis_rc=0 77s kernels=110 mem_instr=537650 tma_skipped=0 generic_non_global=0
+email-Enron pr_base trace_rc=0 170s Correct size=174M analysis_rc=0 240s kernels=105 mem_instr=5438020 tma_skipped=0 generic_non_global=0
+email-Enron cc_base trace_rc=0 27s Correct size=25M analysis_rc=0 22s kernels=6 mem_instr=602412 tma_skipped=0 generic_non_global=0
+email-Enron cc_warp trace_rc=0 60s Correct size=38M analysis_rc=0 18s kernels=6 mem_instr=593152 tma_skipped=0 generic_non_global=0
+roadNet-CA cc_base trace_rc=0 814s Correct size=741M analysis_rc=0 849s kernels=14 mem_instr=12056952 tma_skipped=0 generic_non_global=0
+email-Enron cc_afforest trace_rc=0 3s Correct size=1,3M analysis_rc=0 1s kernels=6 mem_instr=30743 tma_skipped=0 generic_non_global=0
+./trace_reuse.sh: line 10: 39375 Killed                  python3 -I "$ROOT/reuse_analysis.py" "$T/traces" "$ROOT/results/reuse/${g}_${b}.csv" "$CAPS" 2> "$T/reuse.log"
+roadNet-CA pr_base trace_rc=0 3861s Correct size=3,0G analysis_rc=137 3766s kernel-85-ctx_0x5c6933acb150.trace.xz: 23.58 MB footprint, avail@2.0MB 1.05 MB

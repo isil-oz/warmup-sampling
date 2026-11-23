@@ -1,0 +1,91 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/web-Stanford/pr_warp/on2.tsv
+[l2flush] context 0x61dcfb09b5e0: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=114 flushed=114 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=114 graph_kernels=0
+PageRank by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/web-Stanford.mtx
+Removing redundent edges... 639722 redundent edges are removed
+|V| 281903 |E| 3985272
+This graph is symmetrized
+Launching CUDA PR solver (1102 CTAs, 256 threads/CTA) ...
+  1    0.901025
+  2    0.531903
+  3    0.333569
+  4    0.222632
+  5    0.152849
+  6    0.108298
+  7    0.078383
+  8    0.057783
+  9    0.043317
+ 10    0.032850
+ 11    0.025240
+ 12    0.019547
+ 13    0.015288
+ 14    0.012028
+ 15    0.009531
+ 16    0.007586
+ 17    0.006072
+ 18    0.004873
+ 19    0.003932
+ 20    0.003178
+ 21    0.002578
+ 22    0.002095
+ 23    0.001708
+ 24    0.001393
+ 25    0.001140
+ 26    0.000933
+ 27    0.000766
+ 28    0.000629
+ 29    0.000517
+ 30    0.000426
+ 31    0.000351
+ 32    0.000289
+ 33    0.000239
+ 34    0.000198
+ 35    0.000164
+ 36    0.000135
+ 37    0.000112
+ 38    0.000093
+	iterations = 38.
+	runtime [cuda_pull_warp] = 24.273000 ms.
+Verifying...
+  1    0.901027
+  2    0.531907
+  3    0.333570
+  4    0.222632
+  5    0.152849
+  6    0.108298
+  7    0.078383
+  8    0.057783
+  9    0.043317
+ 10    0.032851
+ 11    0.025241
+ 12    0.019548
+ 13    0.015288
+ 14    0.012027
+ 15    0.009530
+ 16    0.007585
+ 17    0.006072
+ 18    0.004873
+ 19    0.003932
+ 20    0.003178
+ 21    0.002578
+ 22    0.002095
+ 23    0.001708
+ 24    0.001393
+ 25    0.001140
+ 26    0.000933
+ 27    0.000766
+ 28    0.000629
+ 29    0.000517
+ 30    0.000426
+ 31    0.000351
+ 32    0.000289
+ 33    0.000240
+ 34    0.000198
+ 35    0.000164
+ 36    0.000135
+ 37    0.000112
+ 38    0.000092
+	iterations = 38.
+	runtime [serial] = 277.272000 ms.
+Correct

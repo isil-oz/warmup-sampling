@@ -1,0 +1,15 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/roadNet-CA/sssp_linear_base/on1.tsv
+[l2flush] context 0x591a5d79add0: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=556 flushed=556 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=556 graph_kernels=0
+Single Source Shortest Path by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/roadNet-CA.mtx
+Removing redundent edges... 5533214 redundent edges are removed
+|V| 1965206 |E| 5533214
+This graph is symmetrized
+Launching CUDA SSSP solver (block_size = 256) ...
+	iterations = 555.
+	runtime [cuda_linear_base] = 30.673000 ms.
+Verifying...
+	iterations = 1957027.
+	runtime [verify] = 182.489000 ms.
+Correct

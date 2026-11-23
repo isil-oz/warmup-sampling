@@ -1,0 +1,15 @@
+[l2flush] injected: mode=off factor=2.00 out=/home/isil/l2flush-inject/results/conjugateGradient/off2.tsv
+[l2flush] mode=off launches=93 flushed=0 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=93 graph_kernels=0
+GPU Device 0: "Ampere" with compute capability 8.6
+
+> GPU device has 20 Multi-Processors, SM 8.6 compute capabilities
+
+iteration =   1, residual = 4.449882e+01
+iteration =   2, residual = 3.245218e+00
+iteration =   3, residual = 2.690220e-01
+iteration =   4, residual = 2.307639e-02
+iteration =   5, residual = 1.993140e-03
+iteration =   6, residual = 1.846192e-04
+iteration =   7, residual = 1.693379e-05
+iteration =   8, residual = 1.600115e-06
+Test Summary:  Error amount = 0.000000

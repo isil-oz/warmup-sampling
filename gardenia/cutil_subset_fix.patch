@@ -1,0 +1,20 @@
+diff --git a/include/cutil_subset.h b/include/cutil_subset.h
+index 28356ac..414e114 100644
+--- a/include/cutil_subset.h
++++ b/include/cutil_subset.h
+@@ -27,6 +27,15 @@
+ #endif
+ 
+ static unsigned CudaTest(const char *msg) {
++  // Local fix: upstream body is empty, and with no return statement GCC 11 at
++  // -O3 treats the end as unreachable, so optimized binaries crash.
++  // cudaGetLastError() does not synchronize, so kernel timing is unaffected.
++  cudaError_t e = cudaGetLastError();
++  if (e != cudaSuccess) {
++    fprintf(stderr, "%s: %s\n", msg, cudaGetErrorString(e));
++    exit(-1);
++  }
++  return 0;
+ }
+ 
+ // you must first call the cudaGetDeviceProperties() function, then pass

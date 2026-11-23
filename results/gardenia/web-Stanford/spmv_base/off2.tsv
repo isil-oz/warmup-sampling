@@ -1,0 +1,3 @@
+# l2flush mode=off factor=2.00
+corr_id	start_ns	end_ns	device	context	stream	grid	block	graph_id	name
+1	1795176537730285640	1795176537732600088	0	1	7	1102,1,1	256,1,1	0	_Z15spmv_csr_scalariPKmPKiPKfS4_Pf

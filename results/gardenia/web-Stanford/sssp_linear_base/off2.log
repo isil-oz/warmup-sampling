@@ -1,0 +1,14 @@
+[l2flush] injected: mode=off factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/web-Stanford/sssp_linear_base/off2.tsv
+[l2flush] mode=off launches=110 flushed=0 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=110 graph_kernels=0
+Single Source Shortest Path by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/web-Stanford.mtx
+Removing redundent edges... 639722 redundent edges are removed
+|V| 281903 |E| 3985272
+This graph is symmetrized
+Launching CUDA SSSP solver (block_size = 256) ...
+	iterations = 109.
+	runtime [cuda_linear_base] = 53.159000 ms.
+Verifying...
+	iterations = 255265.
+	runtime [verify] = 30.804000 ms.
+Correct

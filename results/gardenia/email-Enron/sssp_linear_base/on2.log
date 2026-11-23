@@ -1,0 +1,15 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/email-Enron/sssp_linear_base/on2.tsv
+[l2flush] context 0x6284f912f070: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=11 flushed=11 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=11 graph_kernels=0
+Single Source Shortest Path by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/email-Enron.mtx
+Removing redundent edges... 367662 redundent edges are removed
+|V| 36692 |E| 367662
+This graph is symmetrized
+Launching CUDA SSSP solver (block_size = 256) ...
+	iterations = 10.
+	runtime [cuda_linear_base] = 4.509000 ms.
+Verifying...
+	iterations = 33696.
+	runtime [verify] = 2.678000 ms.
+Correct

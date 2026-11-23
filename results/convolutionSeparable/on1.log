@@ -1,0 +1,24 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/convolutionSeparable/on1.tsv
+[l2flush] context 0x6309aeaaa040: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=34 flushed=34 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=34 graph_kernels=0
+[./convolutionSeparable] - Starting...
+GPU Device 0: "Ampere" with compute capability 8.6
+
+Image Width x Height = 3072 x 3072
+
+Allocating and initializing host arrays...
+Allocating and initializing CUDA arrays...
+Running GPU convolution (16 identical iterations)...
+
+convolutionSeparable, Throughput = 10032.2203 MPixels/sec, Time = 0.00094 s, Size = 9437184 Pixels, NumDevsUsed = 1, Workgroup = 0
+
+Reading back GPU results...
+
+Checking the results...
+ ...running convolutionRowCPU()
+ ...running convolutionColumnCPU()
+ ...comparing the results
+ ...Relative L2 norm: 0.000000E+00
+
+Shutting down...
+Test passed

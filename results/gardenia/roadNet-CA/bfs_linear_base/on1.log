@@ -1,0 +1,14 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/roadNet-CA/bfs_linear_base/on1.tsv
+[l2flush] context 0x604f45ee4dd0: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+[l2flush] mode=on launches=556 flushed=556 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=556 graph_kernels=0
+Breadth-first Search by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/roadNet-CA.mtx
+Removing redundent edges... 5533214 redundent edges are removed
+|V| 1965206 |E| 5533214
+This graph is symmetrized
+Launching CUDA BFS solver (256 threads/CTA) ...
+	iterations = 555.
+	runtime [cuda_linear_base] = 33.361000 ms.
+Verifying...
+	runtime [serial] = 48.667000 ms.
+Correct

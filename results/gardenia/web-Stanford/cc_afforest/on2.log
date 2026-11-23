@@ -1,0 +1,14 @@
+[l2flush] injected: mode=on factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/web-Stanford/cc_afforest/on2.tsv
+[l2flush] context 0x5a6e7557a820: L2 2097152 B, flush buffer 4194304 B, grid 160 x 256
+Connected Component by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/web-Stanford.mtx
+Removing redundent edges... 639722 redundent edges are removed
+|V| 281903 |E| 3985272
+This graph is symmetrized
+Launching CUDA CC solver (1102 CTAs, 256 threads/CTA) ...
+Skipping largest intermediate component (ID: 1, approx. 0% of the graph)
+[l2flush] mode=on launches=6 flushed=6 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=6 graph_kernels=0
+	runtime [cuda_afforest] = 5.521000 ms.
+Verifying...
+	runtime [serial] = 15.052000 ms.
+Correct

@@ -1,0 +1,13 @@
+[l2flush] injected: mode=off factor=2.00 out=/home/isil/l2flush-inject/results/gardenia/web-Stanford/spmv_base/off3.tsv
+[l2flush] mode=off launches=1 flushed=0 skipped(capture)=0 skipped(error)=0 graph_launches=0 kernel_records=1 graph_kernels=0
+Sparse Matrix-Vector Multiplication by Xuhao Chen
+Reading (.mtx) input file /home/isil/l2flush-inject/graphs/web-Stanford.mtx
+Removing redundent edges... 639722 redundent edges are removed
+|V| 281903 |E| 3985272
+This graph is symmetrized
+Launching CUDA SpMV solver (1102 CTAs, 256 threads/CTA) ...
+	runtime [cuda_base] = 2.9590 ms (  2.69 GFLOP/s  17.7 GB/s) [L2 error 0.000000]
+Verifying...
+	runtime [serial] = 5.012000 ms.
+	[max error  0.000001]
+Correct
